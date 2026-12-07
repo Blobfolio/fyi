@@ -29,7 +29,7 @@ utc2k =         { workspace = true, features = ["local"], optional = true }
 signal-hook = { workspace = true, optional = true }
 
 [target.'cfg(windows)'.dependencies.windows-sys]
-version = "0.61.2"
+version = "0.101.0"
 features = [
 	"Win32_Foundation",
 	"Win32_Storage_FileSystem",
